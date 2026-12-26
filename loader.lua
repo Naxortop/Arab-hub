@@ -19,7 +19,7 @@
 -- suit the screen; the hub runs without its films, so one that does not arrive never stops a
 -- start.
 
-local RAW = "https://raw.githubusercontent.com/Naxortop/based-hub/"
+local RAW = "https://raw.githubusercontent.com/Naxortop/arab-hub/"
 local ROOT, SCRIPT, LIST = "BasedHub", "BasedHub.lua", "install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1
