@@ -9,7 +9,7 @@
 -- build is out, fetches only what changed if one is, and starts the hub. With no network it
 -- starts the build that is already installed.
 --
--- It writes to two places in the executor's workspace and nowhere else: the file Arabhub.lua
+-- It writes to two places in the executor's workspace and nowhere else: the file ArabHub.lua
 -- and the folder ArabHub/, and never over the settings you saved there. The list of files is
 -- install.json on the main branch. It names one commit and every file is fetched from that
 -- commit, so a list and its files always belong together; each file is checked against the
