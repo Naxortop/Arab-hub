@@ -1,6 +1,6 @@
 -- ARAB Hub: the installer.
 --
---   loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/arab-hub/main/loader.lua"))()
+--   loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/Arab-hub/main/loader.lua"))()
 --
 -- The first time, it fetches the hub, the files the hub draws with (fonts, icons, textures,
 -- sounds) and its films (the two intros, and the one on the Home tab), shows how far along it
@@ -18,7 +18,7 @@
 -- suit the screen; the hub runs without its films, so one that does not arrive never stops a
 -- start.
 
-local RAW = "https://raw.githubusercontent.com/Naxortop/arab-hub/"
+local RAW = "https://raw.githubusercontent.com/Naxortop/Arab-hub/"
 local ROOT, SCRIPT, LIST = "ArabHub", "ArabHub.lua", "install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1
