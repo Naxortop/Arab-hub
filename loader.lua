@@ -9,7 +9,7 @@
 -- build is out, fetches only what changed if one is, and starts the hub. With no network it
 -- starts the build that is already installed.
 --
--- It writes to two places in the executor's workspace and nowhere else: the file ArabHub.lua
+-- It writes to two places in the executor's workspace and nowhere else: the file Arabhub.lua
 -- and the folder ArabHub/, and never over the settings you saved there. The list of files is
 -- install.json on the main branch. It names one commit and every file is fetched from that
 -- commit, so a list and its files always belong together; each file is checked against the
@@ -147,7 +147,8 @@ local function wanted(list, record)
         end
       end
       if not here or record.files[path] ~= item.stamp then
-        need[#need + 1] = { name = path, from = path, to = to, size = item.size, stamp = item.stamp }
+        local source = type(item.from) == "string" and plain(item.from) and item.from or path
+        need[#need + 1] = { name = path, from = source, to = to, size = item.size, stamp = item.stamp }
         bytes += item.size
       end
     end
