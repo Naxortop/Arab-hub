@@ -148,6 +148,14 @@ local function wanted(list, record)
       end
       if not here or record.files[path] ~= item.stamp then
         local source = type(item.from) == "string" and plain(item.from) and item.from or path
+        if not item.from then
+          local sound = string.match(path, "^sfx/(.+)$")
+          if sound and sound ~= "bh_fly2_buffet.ogg" then
+            source = "Arabhub/sfx/BasedHub_sfx_" .. sound
+          elseif sound or string.match(path, "^fx/") or string.match(path, "^img/") then
+            source = "Arabhub/" .. path
+          end
+        end
         need[#need + 1] = { name = path, from = source, to = to, size = item.size, stamp = item.stamp }
         bytes += item.size
       end
