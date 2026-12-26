@@ -1,4 +1,3 @@
-
 -- ARAB Hub: the installer.
 --
 --   loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/based-hub/main/loader.lua"))()
@@ -19,7 +18,7 @@
 -- suit the screen; the hub runs without its films, so one that does not arrive never stops a
 -- start.
 
-local RAW = "https://raw.githubusercontent.com/Naxortop/arab-hub/"
+local RAW = "https://raw.githubusercontent.com/Naxortop/based-hub/"
 local ROOT, SCRIPT, LIST = "BasedHub", "BasedHub.lua", "install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1
@@ -316,7 +315,7 @@ local function screen()
     BorderSizePixel = 0
   }, gui)
 
-  make("UICorner", { CornerRadius = UDim.new(0, 24) }, card)
+  make("UICner", { CornerRadius = UDim.new(0, 24) }, card)
   local rim = make("UIStroke", { Color = Color3.new(1, 1, 1), Transparency = 1, Thickness = 1 }, card)
   local zoom = make("UIScale", { Scale = 1 }, card)
   local texts = {}
