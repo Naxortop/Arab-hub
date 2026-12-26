@@ -1,6 +1,6 @@
 -- ARAB Hub: the installer.
 --
---   loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/based-hub/main/loader.lua"))()
+--   loadstring(game:HttpGet("https://raw.githubusercontent.com/Naxortop/arab-hub/main/loader.lua"))()
 --
 -- The first time, it fetches the hub, the files the hub draws with (fonts, icons, textures,
 -- sounds) and its films (the two intros, and the one on the Home tab), shows how far along it
@@ -9,8 +9,8 @@
 -- build is out, fetches only what changed if one is, and starts the hub. With no network it
 -- starts the build that is already installed.
 --
--- It writes to two places in the executor's workspace and nowhere else: the file BasedHub.lua
--- and the folder BasedHub/, and never over the settings you saved there. The list of files is
+-- It writes to two places in the executor's workspace and nowhere else: the file ArabHub.lua
+-- and the folder ArabHub/, and never over the settings you saved there. The list of files is
 -- install.json on the main branch. It names one commit and every file is fetched from that
 -- commit, so a list and its files always belong together; each file is checked against the
 -- size the list gives for it before it is written. A film is a few thousand frames, so it
@@ -18,8 +18,8 @@
 -- suit the screen; the hub runs without its films, so one that does not arrive never stops a
 -- start.
 
-local RAW = "https://raw.githubusercontent.com/Naxortop/based-hub/"
-local ROOT, SCRIPT, LIST = "BasedHub", "BasedHub.lua", "install.json"
+local RAW = "https://raw.githubusercontent.com/Naxortop/arab-hub/"
+local ROOT, SCRIPT, LIST = "ArabHub", "ArabHub.lua", "install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1
 local WORKERS, TRIES = 4, 3
@@ -315,7 +315,7 @@ local function screen()
     BorderSizePixel = 0
   }, gui)
 
-  make("UICner", { CornerRadius = UDim.new(0, 24) }, card)
+  make("UICorner", { CornerRadius = UDim.new(0, 24) }, card)
   local rim = make("UIStroke", { Color = Color3.new(1, 1, 1), Transparency = 1, Thickness = 1 }, card)
   local zoom = make("UIScale", { Scale = 1 }, card)
   local texts = {}
