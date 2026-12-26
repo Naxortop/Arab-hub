@@ -1,4 +1,4 @@
-local RAW = "https://raw.githubusercontent.com/Naxortop/arab-hub/main/"
+local RAW = "https://raw.githubusercontent.com/Naxortop/Arab-hub/main/"
 local ROOT, SCRIPT, LIST = "ArabHub", "ArabHub.lua", "install.json"
 local genv = (type(getgenv) == "function" and getgenv()) or _G
 if genv.ARAB_INSTALLING then return end
