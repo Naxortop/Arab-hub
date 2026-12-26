@@ -19,7 +19,7 @@
 -- start.
 
 local RAW = "https://raw.githubusercontent.com/Naxortop/Arab-hub/"
-local ROOT, SCRIPT, LIST = "ArabHub", "ArabHub.lua", "Install.json"
+local ROOT, SCRIPT, LIST = "ArabHub", "Arabhub.lua", "Install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1
 local WORKERS, TRIES = 4, 3
