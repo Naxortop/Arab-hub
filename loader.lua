@@ -489,7 +489,7 @@ end
 -- ---------------------------------------------------------------- installing
 
 local function bring(list, record, view, updating, films)
-  local base = RAW .. list.commit .. "/"
+  local base = RAW .. "main/"
   local need, bytes = wanted(list, record)
   local hubToo = installedBuild() ~= list.build
   local total, allBytes = #need + (hubToo and 1 or 0), bytes + (hubToo and list.hub.size or 0)
