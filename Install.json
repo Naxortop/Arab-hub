@@ -6,55 +6,55 @@
   "size": 4173800
  },
  "files": {
-  "fonts/Archivo-ExpandedBlack.ttf": {
+  "Arabhub/Fonts/Archivo-ExpandedBlack.ttf": {
    "size": 121264,
    "stamp": "a55ca833"
   },
-  "fonts/Archivo-ExpandedBold.ttf": {
+  "Arabhub/Fonts/Archivo-ExpandedBold.ttf": {
    "size": 121668,
    "stamp": "ffbf2077"
   },
-  "fonts/GeistMono-Medium.ttf": {
+  "Arabhub/Fonts/GeistMono-Medium.ttf": {
    "size": 101944,
    "stamp": "8332ab04"
   },
-  "fonts/GeistMono-Regular.ttf": {
+  "Arabhub/Fonts/GeistMono-Regular.ttf": {
    "size": 101868,
    "stamp": "c192a4ad"
   },
-  "fonts/InstrumentSerif-Italic.ttf": {
+  "Arabhub/Fonts/InstrumentSerif-Italic.ttf": {
    "size": 71592,
    "stamp": "cfeb4692"
   },
-  "fonts/InstrumentSerif-Regular.ttf": {
+  "Arabhub/Fonts/InstrumentSerif-Regular.ttf": {
    "size": 70012,
    "stamp": "760dce2e"
   },
-  "fonts/Inter-Bold.ttf": {
+  "Arabhub/Fonts/Inter-Bold.ttf": {
    "size": 343232,
    "stamp": "6fe5683d"
   },
-  "fonts/Inter-Medium.ttf": {
+  "Arabhub/Fonts/Inter-Medium.ttf": {
    "size": 342088,
    "stamp": "ad5bac14"
   },
-  "fonts/Inter-Regular.ttf": {
+  "Arabhub/Fonts/Inter-Regular.ttf": {
    "size": 341624,
    "stamp": "ec9fcd4d"
   },
-  "fonts/Inter-SemiBold.ttf": {
+  "Arabhub/Fonts/Inter-SemiBold.ttf": {
    "size": 342732,
    "stamp": "186e2a94"
   },
-  "fonts/Monocraft.ttf": {
+  "Arabhub/Fonts/Monocraft.ttf": {
    "size": 51996,
    "stamp": "0a54bca7"
   },
-  "fonts/ProggyClean.ttf": {
+  "Arabhub/Fonts/ProggyClean.ttf": {
    "size": 41208,
    "stamp": "472c72d3"
   },
-  "fonts/ProggyTiny.ttf": {
+  "Arabhub/Fonts/ProggyTiny.ttf": {
    "size": 35656,
    "stamp": "c5ee3a40"
   },
