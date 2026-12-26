@@ -1,2 +1,0 @@
-# Arab-hub
-Scriptblox
